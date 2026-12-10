@@ -4,6 +4,17 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23627612.svg)](https://doi.org/10.5281/zenodo.23627612)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47091999131-29159ca0/](certificates/kernel-certificate-run47091999131-29159ca0/) holds the unmodified CI artifact from [run 47091999131](https://github.com/BenFrohman/HodgeDisproof/actions/runs/47091999131) on commit `29159ca0` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.22.0`
+- `Build completed successfully.`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 6 theorems in 2 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 3 of 3 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43953903981) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `34af749`, `leanprover/lean4:v4.22.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **6 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 3 of 3 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/HodgeDisproof/actions/runs/43938060415)).

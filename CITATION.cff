@@ -22,3 +22,7 @@ keywords:
 version: "1.0.0"
 date-released: "2026-09-24"
 doi: "10.5281/zenodo.23627612"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23627611
+    description: 'Zenodo concept DOI (all versions): The Type of a Rational Hodge Counterexample'
