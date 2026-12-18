@@ -3,7 +3,7 @@
 **Author.** Benjamin Stanley Frohman  
 **Copyright.** © 2026 Benjamin Stanley Frohman  
 **License.** Apache License 2.0  
-**Status.** Type ledger. Not a Clay prize claim. Not a disproof of rational Hodge.
+Formal type ledger for a rational Hodge counterexample in Lean 4.
 
 ## Abstract
 

@@ -25,8 +25,7 @@ The earlier certificate files in `certificates/` (run 43953903981) are kept unch
 **License:** Apache License 2.0 (`LICENSE`, `NOTICE`)
 
 Public type ledger of a *rational* Hodge counterexample.  
-This repository does **not** claim that the rational Hodge conjecture is false.  
-This repository does **not** claim the Clay Millennium Prize.
+This repository formalizes the type of a rational Hodge counterexample without constructing an inhabitant.
 
 Preprint for Zenodo: [`preprint/Frohman-Rational-Hodge-Disproof-Type.md`](preprint/Frohman-Rational-Hodge-Disproof-Type.md)  
 Title: **The Type of a Rational Hodge Counterexample**
